@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>SmartPhish AI Detector</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>SmartPhish AI Detector</h1>
+        <p>Paste an email or suspicious message to analyze for phishing indicators.</p>
+      </header>
+
+      <main>
+        <section class="left">
+          <label for="emailText">Email or Message Text</label>
+          <textarea id="emailText" rows="12" placeholder="Paste email body here..."></textarea>
+
+          <div class="controls">
+            <select id="modelSelect">
+              <option value="logistic">Logistic Regression</option>
+              <option value="random_forest">Random Forest</option>
+              <option value="naive_bayes">Naive Bayes</option>
+              <option value="decision_tree">Decision Tree</option>
+            </select>
+            <button id="analyzeBtn" class="primary">Analyze</button>
+          </div>
+        </section>
+
+        <section class="right">
+          <div class="card"><h3>Prediction</h3><div id="prediction">-</div></div>
+          <div class="card"><h3>Phishing Probability</h3><div id="probability">-</div></div>
+          <div class="card"><h3>Confidence</h3><div id="confidence">-</div></div>
+          <div class="card"><h3>Risk Level</h3><div id="risk">-</div></div>
+          <div class="card small"><h3>Explanation</h3><div id="explanation">-</div></div>
+          <div class="card small"><h3>Model Comparison</h3><div id="modelResults">-</div></div>
+        </section>
+      </main>
+    </div>
+
+    <script src="/static/js/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,26 @@
+{
+  "logistic": {
+    "precision": 100.0,
+    "recall": 80.0,
+    "f1": 88.89,
+    "accuracy": 90.0
+  },
+  "random_forest": {
+    "precision": 100.0,
+    "recall": 90.0,
+    "f1": 94.74,
+    "accuracy": 95.0
+  },
+  "naive_bayes": {
+    "precision": 50.0,
+    "recall": 90.0,
+    "f1": 64.29,
+    "accuracy": 50.0
+  },
+  "decision_tree": {
+    "precision": 88.89,
+    "recall": 80.0,
+    "f1": 84.21,
+    "accuracy": 85.0
+  }
+}
